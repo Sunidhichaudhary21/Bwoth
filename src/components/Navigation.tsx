@@ -91,7 +91,7 @@ export function Navigation() {
                     : 'bg-white text-[#2c5282] hover:bg-gray-100'
                 }`}
             >
-                Get App
+                Contact Us
             </a>
           </div>
 
