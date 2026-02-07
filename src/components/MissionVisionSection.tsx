@@ -17,10 +17,10 @@ export function MissionVisionSection() {
             <h2 className="text-4xl lg:text-5xl font-serif text-primary">Our Mission</h2>
             <div className="space-y-6 text-lg text-text-main leading-relaxed">
               <p>
-                Our mission is to revolutionize the fashion industry through a unique buyback program that allows consumers to return their clothes after a period of use. We aim to solve the problem of wardrobe clutter by offering a sustainable solution that benefits both consumers and sellers.
+                <span className="font-semibold text-primary">Bworth Technologies</span> Our mission is to revolutionize the fashion industry through a unique buyback program that allows consumers to return their clothes after a period of use, ensuring that every item has an extended lifecycle. We aim to solve the problem of wardrobe clutter by offering a sustainable solution that benefits both consumers and sellers.
               </p>
               <p>
-                By organizing offline events and partnering with brands, we intend to create a direct and engaging platform. We are committed to providing a flexible commission program for sellers and ensuring the clearance of dead stock, promoting a circular economy.
+                By organizing offline events in residential societies and partnering with brands, we intend to create a direct and engaging platform for our customers. We are committed to providing a flexible commission program for sellers and ensuring the clearance of dead stock, thus promoting a circular economy. Our mission is to foster trust and build long-term relationships with our customers by offering innovative and sustainable fashion solutions.
               </p>
             </div>
           </motion.div>
@@ -71,10 +71,10 @@ export function MissionVisionSection() {
             <h2 className="text-4xl lg:text-5xl font-serif text-primary">Our Vision</h2>
             <div className="space-y-6 text-lg text-text-main leading-relaxed">
               <p>
-                BWorth Technologies envisions creating a sustainable ecosystem within the fashion marketplace. Our goal is to transform the fast fashion industry by promoting sustainability and environmental consciousness.
+                <span className="font-semibold text-primary">BWorth Technologies Private Limited</span> envisions creating a sustainable ecosystem within the fashion marketplace, where both consumers and sellers benefit in a win-win scenario. Our goal is to transform the fast fashion industry by promoting sustainability and environmental consciousness.
               </p>
               <p>
-                By addressing the common issue of overfilled wardrobes, we aim to provide a solution that helps individuals manage their wardrobe efficiently. Our vision is to make fashion consumption more responsible and to instill a sense of value in every garment purchased.
+                By addressing the common issue of overfilled wardrobes with clothes that are no longer worn but not entirely discarded, we aim to provide a solution that helps individuals manage their wardrobe efficiently but also contributes to environmental sustainability. Our vision is to make fashion consumption more responsible and to instill a sense of value in every garment purchased.
               </p>
             </div>
           </motion.div>
