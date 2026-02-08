@@ -36,7 +36,7 @@ export function ContactSection() {
             
             <div className="space-y-10">
               <div className="flex items-start gap-6">
-                <div className="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center flex-shrink-0">
+                <div className="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center shrink-0">
                   <Phone className="w-5 h-5 text-white" />
                 </div>
                 <div>
@@ -48,7 +48,7 @@ export function ContactSection() {
               </div>
 
               <div className="flex items-start gap-6">
-                <div className="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center flex-shrink-0">
+                <div className="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center shrink-0">
                   <Mail className="w-5 h-5 text-white" />
                 </div>
                 <div>
@@ -60,7 +60,7 @@ export function ContactSection() {
               </div>
 
               <div className="flex items-start gap-6">
-                <div className="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center flex-shrink-0">
+                <div className="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center shrink-0">
                   <MapPin className="w-5 h-5 text-white" />
                 </div>
                 <div>
