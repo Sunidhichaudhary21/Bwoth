@@ -81,7 +81,7 @@ export function AboutSection() {
                     viewport={{ once: true, margin: "-10%" }}
                     transition={{ duration: 0.5, delay: index * 0.1 }}
                     
-                    className="static lg:sticky bg-white p-6 lg:p-10 rounded-2xl lg:rounded-t-3xl shadow-xl border border-gray-100 min-h-[auto] lg:min-h-[400px]"
+                    className="static lg:sticky bg-white p-6 lg:p-10 rounded-2xl lg:rounded-t-3xl shadow-xl border border-gray-100 min-h-auto lg:min-h-100"
                     
                     style={{ 
                       // CALC UPDATE:
