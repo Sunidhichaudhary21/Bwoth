@@ -3,7 +3,7 @@ import { Cog } from 'lucide-react';
 
 export function BrandAssociationSection() {
   return (
-    <section className="relative py-24 lg:py-32 bg-[#050914] overflow-hidden text-white border-t border-white/5">
+    <section id="brands" className="relative py-24 lg:py-32 bg-[#050914] overflow-hidden text-white border-t border-white/5">
       
       {/* --- BACKGROUND AMBIANCE (Green Industrial Theme) --- */}
       {/* 1. The Rotating Gear (Symbol of Industry) - Now Green */}

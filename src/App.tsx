@@ -6,6 +6,7 @@ import { MissionVisionSection } from './components/MissionVisionSection';
 import { BuybackSection } from './components/BuybackSection';
 import { BrandAssociationSection } from './components/BrandAssociationSection';
 import { ContactSection } from './components/ContactSection';
+import { LocationSection } from './components/LocationSection';
 import { Footer } from './components/Footer';
 
 function App() {
@@ -18,7 +19,8 @@ function App() {
       <MissionVisionSection />
       <BuybackSection />
       <BrandAssociationSection />
-      <ContactSection /> 
+      <ContactSection />
+      <LocationSection />
       <Footer />
     </div>
   );

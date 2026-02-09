@@ -1,70 +1,54 @@
-import { useState, useEffect } from 'react';
+import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Menu, X } from 'lucide-react';
+import logo from '../assets/logo.webp';
 
 export function Navigation() {
   const [isOpen, setIsOpen] = useState(false);
-  const [scrolled, setScrolled] = useState(false);
 
-  useEffect(() => {
-    const handleScroll = () => {
-      const heroHeight = window.innerHeight - 100;
-      setScrolled(window.scrollY > heroHeight);
-    };
-    
-    window.addEventListener('scroll', handleScroll);
-    return () => window.removeEventListener('scroll', handleScroll);
-  }, []);
 
-  // Smooth Scroll Function with Offset
   const handleNavClick = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
-    e.preventDefault(); // Stop the default "jump"
+    e.preventDefault();
+    e.stopPropagation();
     
     const targetId = href.replace('#', '');
     const element = document.getElementById(targetId);
 
     if (element) {
       const offset = 100;
-      const bodyRect = document.body.getBoundingClientRect().top;
-      const elementRect = element.getBoundingClientRect().top;
-      const elementPosition = elementRect - bodyRect;
-      const offsetPosition = elementPosition - offset;
-
+      const top = element.offsetTop - offset;
       window.scrollTo({
-        top: offsetPosition,
+        top: top,
         behavior: 'smooth'
       });
+      
+      // Close mobile menu after scroll starts
+      setTimeout(() => {
+        setIsOpen(false);
+      }, 100);
     }
-
-    setIsOpen(false);
   };
 
   const navLinks = [
     { name: 'Home', href: '#home' },
     { name: 'About Us', href: '#about' },
+    { name: 'Services', href: '#products' },
     { name: 'Our Mission', href: '#mission' },
     { name: 'Brands', href: '#brands' },
-    { name: 'Contact', href: '#contact' },
   ];
 
   return (
-    <nav
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        scrolled 
-          ? 'bg-[#f8fafc] shadow-md py-4' 
-          : 'bg-transparent py-6'
-      }`}
-    >
+    <nav className="fixed top-0 left-0 right-0 z-50 bg-[#ffffff] shadow-md py-4">
       <div className="max-w-7xl mx-auto px-6 lg:px-12">
         <div className="flex items-center justify-between">
-          
+
           {/* Logo */}
-          <a 
-            href="#home" 
+          <a
+            href="#home"
             onClick={(e) => handleNavClick(e, '#home')}
-            className={`text-3xl font-serif font-bold tracking-tight transition-colors ${scrolled ? 'text-[#2c5282]' : 'text-white'}`}
+            className={`flex items-center transition-colors`}
           >
-            Bworth
+            <img src={logo} alt="Bworth logo" className="h-8" />
           </a>
 
           {/* Desktop Navigation */}
@@ -73,33 +57,23 @@ export function Navigation() {
               <a
                 key={link.name}
                 href={link.href}
-                // ATTACH THE CLICK HANDLER HERE
                 onClick={(e) => handleNavClick(e, link.href)}
-                className={`text-sm font-medium tracking-wide transition-colors duration-200 cursor-pointer ${
-                  scrolled ? 'text-[#2d3748] hover:text-[#2c5282]' : 'text-white/90 hover:text-white'
-                }`}
+                className="text-sm font-medium tracking-wide transition-colors duration-200 cursor-pointer text-[#2d3748] hover:text-[#2c5282]"
               >
                 {link.name}
               </a>
             ))}
-            <a 
-                href="#contact"
-                onClick={(e) => handleNavClick(e, '#contact')}
-                className={`px-5 py-2.5 rounded-full text-sm font-medium transition-all cursor-pointer ${
-                    scrolled 
-                    ? 'bg-[#2c5282] text-white hover:bg-[#1e3a5f]' 
-                    : 'bg-white text-[#2c5282] hover:bg-gray-100'
-                }`}
+            <a
+              href="#contact"
+              onClick={(e) => handleNavClick(e, '#contact')}
+              className="px-5 py-2.5 rounded-full text-sm font-medium transition-all cursor-pointer bg-[#2c5282] text-white hover:bg-[#1e3a5f]"
             >
-                Contact Us
+              Contact Us
             </a>
           </div>
 
           {/* Mobile menu button */}
-          <button
-            onClick={() => setIsOpen(!isOpen)}
-            className={`lg:hidden p-2 rounded-lg transition-colors ${scrolled ? 'text-[#2d3748]' : 'text-white'}`}
-          >
+          <button onClick={() => setIsOpen(!isOpen)} className="lg:hidden p-2 rounded-lg text-[#2d3748]">
             {isOpen ? <X /> : <Menu />}
           </button>
         </div>
@@ -112,7 +86,7 @@ export function Navigation() {
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
-            className="lg:hidden bg-[#f8fafc] border-t border-gray-200 overflow-hidden"
+            className="lg:hidden bg-white border-t border-gray-200 overflow-hidden"
           >
             <div className="px-6 py-6 space-y-4 flex flex-col">
               {navLinks.map((link) => (

@@ -12,8 +12,8 @@ export function BuybackSection() {
         
         {/* Simple Header */}
         <div className="max-w-3xl mb-16">
-            <span className="text-emerald-500 font-bold tracking-[0.2em] uppercase text-sm mb-4 block">
-                Our Solution
+            <span className="text-emerald-500 font-bold text-4xl mb-4 block">
+                Buyback Program
             </span>
             <h2 className="text-4xl lg:text-5xl font-serif leading-tight text-white">
                 A Comprehensive Solution for <br/> <span className="text-emerald-400">Unwanted Clothing.</span>

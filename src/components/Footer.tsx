@@ -1,4 +1,5 @@
 import { Linkedin, Instagram, Facebook, Twitter } from 'lucide-react';
+import logo from '../assets/logo-footer.webp';
 
 export function Footer() {
   return (
@@ -7,13 +8,13 @@ export function Footer() {
         <div className="flex flex-col md:flex-row items-center justify-between gap-6">
           
           {/* Left Side: Logo Text */}
-          <a href="#home" className="text-2xl font-serif font-bold text-white tracking-wide">
-            Bworth
+          <a href="#home" className="flex items-center">
+            <img src={logo} alt="Bworth logo" className="h-8" />
           </a>
 
           {/* Middle: Copyright Text */}
-          <p className="text-white/40 text-sm text-center md:text-left">
-            Powered by BWorth © 2026. All rights reserved.
+          <p className="text-white text-sm text-center md:text-left">
+            Powered by ❤️ by BWorth © 2026 .
           </p>
 
           {/* Right Side: Social Media Logos */}
